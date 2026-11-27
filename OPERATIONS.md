@@ -216,3 +216,12 @@ The provisional Midterm 1 date was Oct 22; GitHub does not record an approved bo
 - Home Lab Kit request date, A2 mark, dispatch, and tracking remain unconfirmed; no reliable published BIOL 230 delivery estimate located. Contact sciencelab@athabascau.ca to confirm request date, shipment eligibility, dispatch date, carrier/tracking, expected delivery and return lead times. Official lab request: https://www.athabascau.ca/science-and-technology/resources/centre-for-science/labs/lab-kit-request.html
 - AU's BIOL 230 syllabus explicitly requires AU receipt of the Home Lab Kit before transcript release: https://www.athabascau.ca/syllabi/biol/biol230.html
 - Do not assign new exam dates until actual Unit 3–6 coverage, assignment submissions/marks, Final prerequisites and kit status are reconciled. Jan 17 MPAS deadline is at serious risk. No new bookings, submissions, or calendar changes made.
+
+
+## November 27 — conditional Final planning target and grade processing
+
+- Conditional planning target only: **2026-12-14 Final** (earlier preferable if eligible and prepared). This is NOT an exam booking, a confirmed achievable date, or a replacement for a full pace reforecast. Confirm actual course progress and kit/assignment status immediately; if the target cannot be met, seek urgent guidance from AU and Dal MPAS rather than assuming a later date protects admission.
+- AU undergraduate service standards (updated September 21, 2026): electronically submitted assignments, single submission 7–8 business days; multiple assignments 5 additional business days per remaining assignment; electronically submitted exams for marking 7–10 business days from write date. Service standards may be extended by 5 business days. https://www.athabascau.ca/support-services/about/service-standards.html
+- Illustrative Dec 14 exam marking window: Dec 23–Jan 5, counting weekdays after write date and excluding Dec 25–Jan 3 closure. This excludes additional final grade and transcript processing. Actual turnaround can differ.
+- Dal MPAS requires prerequisite grades reflected on transcripts at application and prerequisite completion by Section 2 deadline Jan 17. https://medicine.dal.ca/departments/PAStudies/admissions/degree-requirements.html
+- AU must receive the kit back before transcript release. Actual kit status and all final eligibility/feedback requirements remain unverified. No Calendar or booking change made.
