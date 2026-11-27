@@ -206,3 +206,13 @@ Created Sep 24, 2026 on primary calendar; they are personal targets, not AU-assi
 ## October 22, 2026 operational alert
 
 The provisional Midterm 1 date was Oct 22; GitHub does not record an approved booking or completed exam. Treat that calendar entry as expired and check AU booking rules and availability now. The provisional Quiz 1, Quiz 2 and A1 submission dates also passed without recorded completion; reforecast before moving dates. The official kit-request page previously provided required both Assignment 1 and Assignment 2 submitted before requesting; shipment is separately gated by the Assignment 2 mark. Verify live portal wording if necessary. Current administrative lead times are UNKNOWN, and these unknowns threaten the Dec 1–5 target.
+
+
+## November 27, 2026 — exam and lab-kit deadline alert
+
+- Midterm 1 was requested for Nov 24; actual completion/mark remains unconfirmed. AU permits a five-day emergency window with an available invigilator, subject to course contract; if unwritten, contact Exam Services immediately regarding Nov 29 or new request.
+- Nov 27 new standard ProctorU/myAU requests have an earliest nominal write date of Dec 7 (10-day notice); verify availability and eligibility. Dec 1–5 completion target cannot be met if remaining exams require new requests.
+- AU's Nov 18 holiday notice confirms offices closed Dec 25–Jan 3 inclusive; reopen Jan 4. AU recommends requests by Dec 14 for Jan 1–6 exams or Dec 31 contract ends. No academic expert or exam request processing during closure. Source: https://www.athabascau.ca/news/university-news/news-and-announcements/athabasca-university-2026-holiday-closure.html
+- Home Lab Kit request date, A2 mark, dispatch, and tracking remain unconfirmed; no reliable published BIOL 230 delivery estimate located. Contact sciencelab@athabascau.ca to confirm request date, shipment eligibility, dispatch date, carrier/tracking, expected delivery and return lead times. Official lab request: https://www.athabascau.ca/science-and-technology/resources/centre-for-science/labs/lab-kit-request.html
+- AU's BIOL 230 syllabus explicitly requires AU receipt of the Home Lab Kit before transcript release: https://www.athabascau.ca/syllabi/biol/biol230.html
+- Do not assign new exam dates until actual Unit 3–6 coverage, assignment submissions/marks, Final prerequisites and kit status are reconciled. Jan 17 MPAS deadline is at serious risk. No new bookings, submissions, or calendar changes made.
