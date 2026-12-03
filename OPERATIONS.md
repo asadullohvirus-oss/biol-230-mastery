@@ -225,3 +225,13 @@ The provisional Midterm 1 date was Oct 22; GitHub does not record an approved bo
 - Illustrative Dec 14 exam marking window: Dec 23–Jan 5, counting weekdays after write date and excluding Dec 25–Jan 3 closure. This excludes additional final grade and transcript processing. Actual turnaround can differ.
 - Dal MPAS requires prerequisite grades reflected on transcripts at application and prerequisite completion by Section 2 deadline Jan 17. https://medicine.dal.ca/departments/PAStudies/admissions/degree-requirements.html
 - AU must receive the kit back before transcript release. Actual kit status and all final eligibility/feedback requirements remain unverified. No Calendar or booking change made.
+
+
+## December 3, 2026 — Dal MPAS admissions verification
+
+- Official program admissions page and application portal still list January 2028 entry, Section 1 deadline Dec 13, 2026 11:59 pm EST and Section 2 deadline Jan 17, 2027 11:59 pm EST. Section 2 opens Dec 7; access takes 5–10 business days after Section 1. No announced cancellation, suspension or prerequisite extension found. Application submission status remains unknown.
+- All three prerequisites must be complete by Section 2 deadline, with numerical/letter grades on transcripts at application. Do not assume late prerequisite/transcript acceptance. Confirm AU BIOL 230 acceptance directly with MPAS if not already approved. Email pa.admissions@dal.ca promptly if transcript timing is at risk.
+- Three reference letters required per program-specific page and application portal (general program listing says two); follow program-specific rules, confirm with admissions if uncertain. Letters due Apr 1, 2027. Remaining listed CASPer dates Jan 7, Jan 21, Feb 18, 2027, 9 pm AST; confirm registration availability and applicable cycle.
+- Accreditation Canada listing updated Nov 30, 2026: Dal Physician Assistant Studies status Admitted (accreditation underway, not accredited), expiry May 31, 2028. Dal anticipates accreditation in 2027, not guaranteed. Monitor independently and confirm certification eligibility before accepting an offer.
+- Sources: https://medicine.dal.ca/departments/PAStudies/admissions.html ; https://medicine.dal.ca/departments/PAStudies/admissions/degree-requirements.html ; https://medicine.dal.ca/departments/PAStudies/admissions/submit-supporting-documents.html ; https://medicine.dal.ca/departments/PAStudies/program-details0/accreditation.html ; https://accreditation.ca/assessment-programs/health-education-accreditation/programs/ ; https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=MPAS
+- No change to BIOL 230 academic completion, actual final booking, kit status, application submissions or Calendar established by this research.
