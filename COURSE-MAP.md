@@ -151,7 +151,7 @@ This ordering is authoritative sequencing guidance. The accelerated roadmap chan
 ## Lab architecture
 
 Part 1:
-- eight PowerPhys virtual lab activities (current Rev. 11 Lab Manual and Lab Assignment).
+- eight PowerPhys virtual labs in the supplied Rev. 11 Lab Manual and Lab Assignment. AU’s public activity overview, dated November 30, 2021, lists a different six-lab virtual component. Confirm the assigned Part 1 against the current course-portal copy if it differs from the supplied files.
 
 Part 2:
 - six Home Lab Kit activities,
