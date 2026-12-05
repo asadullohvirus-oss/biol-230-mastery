@@ -1,6 +1,6 @@
 # Operations and Critical Dependencies
 
-Last updated: 2026-11-14
+Last updated: 2026-12-05
 
 ## Course contract
 
@@ -102,12 +102,12 @@ Score:
 Ship date:
 Tracking:
 
-[ ] Kit received
-Receipt date:
-Return deadline:
+[x] Kit received (reported by student on 2026-12-05)
+Receipt date: Exact delivery date not reported.
+Return deadline: Unverified — check the kit insert or course portal.
 
-[ ] PowerPhys labs complete (0/6)
-[ ] Home Lab Kit activities complete (0/6)
+[ ] PowerPhys labs complete (0 of 8 confirmed)
+[ ] Home Lab Kit activities complete (0 of 6 confirmed)
 [ ] Lab Assignment complete
 [ ] Lab Assignment submitted
 Submission date:
@@ -244,3 +244,11 @@ Official MPAS January 2028 intake research verified Dec 3, 2026. Section 1 submi
 References: three total, one verifier for Section 2 supplemental activities. Other two depend on time since completion of undergraduate or related graduate degree: within 3 years two academic; 3–5 years two academic or one academic + one relevant professional; over 5 years two academic, two relevant professional or one of each. Confirm borderline dates and professional eligibility with admissions. Slate e-reference system in Section 1 accepts university, teaching hospital and government email addresses, not personal or ordinary business addresses. Referee may alternatively email pa.admissions@dal.ca directly or mail confidential endorsed sealed form. Identify referees now; confirm portal entry deadline separately from Apr 1 receipt deadline. Form evaluates graduate-level ability, academic achievement, independent study, oral/written communication, creativity/resourcefulness, deadlines, career promise, and relationship to applicant. Referees author their own confidential assessments. Official sources: https://medicine.dal.ca/departments/PAStudies/admissions.html ; https://medicine.dal.ca/departments/PAStudies/admissions/submit-supporting-documents.html ; https://cdn.dal.ca/content/dam/jwp/gradstudies/documents/confidential_reference_form.pdf ; https://medicine.dal.ca/departments/PAStudies/admissions/accepted--what-s-next-.html .
 
 User requested a separate ChatGPT Work admissions command center prompt. New workspace should audit calendar reminders, track application stages, prerequisites, referee eligibility/outreach/receipt, CASPer, interview, and post-offer requirements. Review nearest admissions deadline in BIOL 230 Master reviews until Section 2 is submitted; do not assume application or references complete. No new calendar events, automation, emails, application submission or Work workspace created by this verification.
+
+## December 5, 2026 — Home Lab Kit received
+
+- The student reports the kit has arrived. The Assignment 2 mark, shipment records, and actual lab completion have not been verified from the course portal.
+- The current Rev. 11 Lab Manual and Lab Assignment both specify eight PowerPhys virtual activities and six home activities. The Lab Assignment is one submission worth 10% of the course grade, split 50/50 between the two parts.
+- Collect participant-dependent measurements first. Lab 5A requires one adult male and one adult female, with a separate single-use mouthpiece for each. Complete the two simulated-sample labs separately, using the manual and kit safety instructions.
+- Check the kit insert for the return deadline and address. After all kit-dependent data have been saved, return the kit promptly with tracking; the manual recommends insuring it for at least $400. Verify AU records receipt for transcript release.
+- Lab 3 B.4 timing discrepancy: the manual calls for two minutes followed by another five minutes (seven total), while the assignment table labels the second exercise reading as five minutes. Follow the manual and annotate both the actual seven-minute time and the five additional minutes in the table. Lab 5B measurements go in assignment Table 5.2, despite the manual's Table 5.1 reference; Table 5.2 requests three five-breath totals for tidal volume.
