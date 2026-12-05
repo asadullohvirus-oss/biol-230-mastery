@@ -12,7 +12,7 @@ Status: MIDTERM 1 BOOKED FOR 2026-11-24; UNIT 2 IN PROGRESS — CH5/CH6 FIRST PA
 - Assignments 2–3: no submissions recorded.
 - Midterm 1: **booked for Tuesday, November 24, 2026, at home via ProctorU**; AU exam request recorded complete. Calendar entry is an all-day marker only; **no exam start time is established in the canonical state**.
 - Midterm 2 and Final: no completed exam recorded.
-- Lab Assignment / Home Lab Kit: no completion or kit receipt recorded.
+- Lab Assignment / Home Lab Kit: kit receipt reported December 5, 2026. Lab Assignment and kit return remain unconfirmed. See OPERATIONS.md for the current requirements and return status.
 - Demonstrated mastery remains evidence-based in MASTERY.md; reading/checkpoints do not automatically imply objective mastery.
 
 ## Current Unit 2 state
