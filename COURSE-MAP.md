@@ -151,7 +151,7 @@ This ordering is authoritative sequencing guidance. The accelerated roadmap chan
 ## Lab architecture
 
 Part 1:
-- six PowerPhys virtual lab activities.
+- eight PowerPhys virtual lab activities (current Rev. 11 Lab Manual and Lab Assignment).
 
 Part 2:
 - six Home Lab Kit activities,
